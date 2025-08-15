@@ -2,4 +2,7 @@
 data/
 *.csv
 *.zip
+*.xlsx
+*.parquet
+
 
